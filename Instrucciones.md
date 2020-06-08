@@ -5,7 +5,7 @@ En este momento el proyecto es "funcional", pero faltan muchos elementos para po
 
 Además de lo visto en clases, se agregó el juego [Five Field Kono](https://en.wikipedia.org/wiki/Five_Field_Kono), que está relacionado con algunas *features* que deben implementarse:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/T1lBtF1Pilk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+:movie_camera: [Five Field Kono en acción](https://www.youtube.com/watch?v=T1lBtF1Pilk)
 
 
 ## ¿Qué hay que hacer?
