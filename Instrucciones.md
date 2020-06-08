@@ -1,7 +1,12 @@
 # Proyecto
 
-El proyecto consiste en un framework para jugar juegos de mesa en `Java`, se tiene un código base, el cual se encuentra en este repositorio.
-En este momento el proyecto es "funcional", pero faltan muchos elementos para poder considerarlo un juego completo, la ausencia de muchas `features` merman la experiencia.
+El proyecto consiste en un *framework* para jugar juegos de mesa en `Java`, se tiene un código base, el cual se encuentra en este repositorio.
+En este momento el proyecto es "funcional", pero faltan muchos elementos para poder considerarlo completo, la ausencia de muchas *features* merman la experiencia.
+
+Además de lo visto en clases, se agregó el juego [Five Field Kono](https://en.wikipedia.org/wiki/Five_Field_Kono), que está relacionado con algunas *features* que deben implementarse:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/T1lBtF1Pilk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 
 ## ¿Qué hay que hacer?
 
