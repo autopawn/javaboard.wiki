@@ -39,7 +39,7 @@ Usted como estudiante de lenguajes de programación ha sido elegido para complet
 
 La nota se calcula de la siguiente manera:
 
-`min( ( 1.0 + 0.25*0.7^(n-1) ) * nota , 110)*multiplicador_issue`
+`min( nota * (1.0+0.25*0.7^(n-1)) - atraso, 110)*multiplicador_issue`
 
 Donde `n` es el número de personas que entregó la misma feature.
 Donde `multiplicador_issue` es un multiplicador que es mayor que `1.0` para las issues más complejas.
